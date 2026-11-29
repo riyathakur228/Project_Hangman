@@ -3,7 +3,20 @@
 **Course:** FOCP-1 (C Programming)  
 **Project Name:** project_hangman  
 **Language:** C  
-**Platform:** Windows / Linux (any C compiler)
+**Platform:** Windows / Linux (any C compiler)  
+**Team Name:** PNEUMONOULTRAMICROSCOPICSILICOVOLCANOCONIOSIS  
+**Section:** F
+
+---
+
+## Team Members
+
+| Member | Roll Number | Role |
+|---|---|---|
+| Sarthak Jakhar | 26CSU246 | Developer |
+| RIYA | 26CSU228 | Developer |
+
+Full project documentation is in [docs/Project_Documentation.md](docs/Project_Documentation.md).
 
 ---
 
